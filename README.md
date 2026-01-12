@@ -1,12 +1,4 @@
-[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=16850162)
-# Weekly Assignment
-
-Starter code for weekly assignment
-
-<b>NOTES ON PHP:</b>
-
-<p>To test out your PHP files run the following command in the terminal:</p>
-
-<ol><pre>php -S 0.0.0.0:8000</ol></pre>
-
-<p>You CAN NOT save this to GitHub Pages, since it needs a server in the back end to run it you can also save it to the Class Pi Server but you will have to manually copy it there. </p>
+# What is this?
+This is a little PHP and Python assignment I had in the ICD2O class! Our job was to create two ordering forms, one in Python and one in PHP.
+We were given prices for each option, and then we were assigned on calculating the subtotal, then add a tax, and then give the final total.
+I found that doing calculations in Python and PHP have some similarities, but some differences as well. Either way, it was a fun project!
